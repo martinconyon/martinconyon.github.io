@@ -10,6 +10,7 @@ body{margin:0;background:#fff;color:var(--ink);font:18px/1.55 -apple-system,".SF
 main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
 .top a{color:var(--blue);text-decoration:none}
 h1{font-size:1.8rem;margin:16px 0 4px}
+h2{font-size:1.4rem;margin:36px 0 4px}
 .sub{color:var(--muted);margin:0 0 24px}
 a.card{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:6px;padding:14px 18px;margin:12px 0}
 a.card:hover{background:#F2F4F8}
@@ -32,7 +33,7 @@ h1{font-size:1.4rem}
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
-const TITLES = {"ch14_costs.pdf": "Chapter 14: The Costs of Production", "ch15_perfect_competition.pdf": "Chapter 15: Firms in Competitive Markets", "ch16_monopoly.pdf": "Chapter 16: Monopoly", "ch17_monopolistic_competition.pdf": "Chapter 17: Monopolistic Competition", "ch18_oligopoly.pdf": "Chapter 18: Oligopoly", "ch22_consumer_choice.pdf": "Chapter 22: The Theory of Consumer Choice"};
+const TITLES = {"ch14_costs.pdf": "Chapter 14: The Costs of Production", "ch15_perfect_competition.pdf": "Chapter 15: Firms in Competitive Markets", "ch16_monopoly.pdf": "Chapter 16: Monopoly", "ch17_monopolistic_competition.pdf": "Chapter 17: Monopolistic Competition", "ch18_oligopoly.pdf": "Chapter 18: Oligopoly", "ch22_consumer_choice.pdf": "Chapter 22: The Theory of Consumer Choice", "course_review/EC111_Course_Review.pdf": "Course Review"};
 const f = new URLSearchParams(location.search).get("f") || "";
 const msg = document.getElementById("msg");
 if (!(f in TITLES)) { msg.textContent = "No such file."; }
