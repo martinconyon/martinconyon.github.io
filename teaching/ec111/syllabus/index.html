@@ -30,14 +30,14 @@ h1{font-size:1.4rem}
 <div class="top"><a href="../">&larr; EC 111 home</a></div>
 <h1 id="t">Syllabus</h1>
 <div class="docs"><a class="doc" data-k="syllabus" href="?doc=syllabus">Syllabus, Fall 2026</a><a class="doc" data-k="final" href="?doc=final">Final 2026: logistics</a></div>
-<div class="bar"><a id="dl" href="EC111_Syllabus_Fall2026.pdf" download>Download PDF</a></div>
+<div class="bar"><a id="dl" href="EC111_Syllabus_Fall2026.pdf?v=20261207" download>Download PDF</a></div>
 <p id="msg">Loading…</p>
 <div id="pages"></div>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 const DOCS = {
-  syllabus: {f: "EC111_Syllabus_Fall2026.pdf", t: "Syllabus, Fall 2026"},
+  syllabus: {f: "EC111_Syllabus_Fall2026.pdf?v=20261207", t: "Syllabus, Fall 2026"},
   final: {f: "EC111_Final_2026_logistics.pdf", t: "Final 2026: logistics"}
 };
 const key = new URLSearchParams(location.search).get("doc") === "final" ? "final" : "syllabus";
